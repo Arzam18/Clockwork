@@ -5,6 +5,7 @@
     #include <stdlib.h>  // posix_memalign
 #endif
 #include <thread>
+#include <vector>
 
 namespace Clockwork {
 
